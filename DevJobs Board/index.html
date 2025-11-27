@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>DevJobs Board</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+<header>
+    <h1>DevJobs Board</h1>
+    <p>Ofertas de trabajo para desarrolladores</p>
+</header>
+
+<main>
+    <div class="filters">
+        <button class="filter-btn active" data-role="all">Todos</button>
+        <button class="filter-btn" data-role="frontend">Frontend</button>
+        <button class="filter-btn" data-role="backend">Backend</button>
+        <button class="filter-btn" data-role="fullstack">Full Stack</button>
+    </div>
+
+    <div id="jobs-container" class="jobs-grid">
+        <!-- Aquí se insertarán las ofertas con JavaScript -->
+    </div>
+</main>
+
+<script src="scratch_2.js"></script>
+</body>
+</html>
